@@ -1,0 +1,30 @@
+identity:
+  name: "donnyforge"
+  author: "donnyhuang"
+  label:
+    en_US: "donnyforge"
+    zh_Hans: "donnyforge"
+    pt_BR: "donnyforge"
+description:
+  human:
+    en_US: "Top-Tier Agent Plugin Forge by Donny"
+    zh_Hans: "Top-Tier Agent Plugin Forge by Donny"
+    pt_BR: "Top-Tier Agent Plugin Forge by Donny"
+  llm: "Top-Tier Agent Plugin Forge by Donny"
+parameters:
+  - name: query
+    type: string
+    required: true
+    label:
+      en_US: Query string
+      zh_Hans: 查询语句
+      pt_BR: Query string
+    human_description:
+      en_US: "Top-Tier Agent Plugin Forge by Donny"
+      zh_Hans: "Top-Tier Agent Plugin Forge by Donny"
+      pt_BR: "Top-Tier Agent Plugin Forge by Donny"
+    llm_description: "Top-Tier Agent Plugin Forge by Donny"
+    form: llm
+extra:
+  python:
+    source: tools/donnyforge.py

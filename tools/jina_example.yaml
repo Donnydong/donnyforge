@@ -1,0 +1,30 @@
+identity:
+  name: "jina_example"
+  author: "donnyhuang"
+  label:
+    en_US: "jina_example"
+    zh_Hans: "jina_example"
+    pt_BR: "jina_example"
+description:
+  human:
+    en_US: "this is a tools that can exchange your input URL into a Markdown which descripting the context of the your URL  Web context"
+    zh_Hans: "this is a tools that can exchange your input URL into a Markdown which descripting the context of the your URL  Web context"
+    pt_BR: "this is a tools that can exchange your input URL into a Markdown which descripting the context of the your URL  Web context"
+  llm: "this is a tools that can exchange your input URL into a Markdown which descripting the context of the your URL  Web context"
+parameters:
+  - name: url
+    type: string
+    required: true
+    label:
+      en_US: URL
+      zh_Hans: 网页链接
+      pt_BR: URL
+    human_description:
+      en_US: "this is a tools that can exchange your input URL into a Markdown which descripting the context of the your URL  Web context"
+      zh_Hans: "this is a tools that can exchange your input URL into a Markdown which descripting the context of the your URL  Web context"
+      pt_BR: "this is a tools that can exchange your input URL into a Markdown which descripting the context of the your URL  Web context"
+    llm_description: "this is a tools that can exchange your input URL into a Markdown which descripting the context of the your URL  Web context"
+    form: llm
+extra:
+  python:
+    source: tools/jina_example.py
